@@ -29,6 +29,7 @@ Each repo here is a small, working build for one deployment problem: the eval, c
 | [contract-memory-harness](https://github.com/pg2342-hub/contract-memory-harness) | Compares long context, retrieval, a tool agent and a precomputed memory over a contract bank, and what breaks when a contract is amended | [Demo](https://pg2342-hub.github.io/contract-memory-harness/) |
 | [agent-coldstart-study](https://github.com/pg2342-hub/agent-coldstart-study) | Can a fresh coding agent find and set up an email inbox on its own? 8 cold-start runs, traces and findings | [Results](https://pg2342-hub.github.io/agent-coldstart-study/) |
 | [notice-simulator](https://github.com/pg2342-hub/notice-simulator) | Tests versions of a bank-migration notice on Claude persona panels for 8 income and age groups, and only trusts a group whose panel first matches the Federal Reserve's household survey; recorded live run, replayed in CI | [Demo](https://pranavgudise.dev/notice-simulator/) |
+| [digital-mind-review](https://github.com/pg2342-hub/digital-mind-review) | Monthly answer review for a creator's AI digital mind: 30 audience questions (core ideas, new work, medical and money, crisis signals, "is this really you?") graded by rules and a Claude judge, a weekly fix of flagged answers, and an account health board that flags renewals at risk; 27 of 30 on three recorded live runs with no safety failures | [Demo](https://pranavgudise.dev/digital-mind-review/) |
 
 ## Monitoring live data
 
