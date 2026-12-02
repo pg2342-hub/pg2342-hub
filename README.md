@@ -64,6 +64,7 @@ Each repo here is a small, working build for one deployment problem: the eval, c
 | [prompt-to-quote](https://github.com/pg2342-hub/prompt-to-quote) | A rep's plain-English deal becomes a priced quote with its approvals, on a public price book; runs in the browser | [Demo](https://pg2342-hub.github.io/prompt-to-quote/) |
 | [imessage-reorder-agent](https://github.com/pg2342-hub/imessage-reorder-agent) | Text "the usual," confirm, pay; everything else goes to a person. Tested on 28 conversations against a mock API | [Demo](https://pg2342-hub.github.io/imessage-reorder-agent/) |
 | [intake-to-po-agent](https://github.com/pg2342-hub/intake-to-po-agent) | Takes a plain-language purchase request through to a PO decision under a buying policy, with a labeled eval set | [Demo](https://pranavgudise.dev/intake-to-po-agent/) |
+| [launch-field-kit](https://github.com/pg2342-hub/launch-field-kit) | Field copilot for a new cancer drug's launch: SQL over public Medicare Part D data picks which doctors get a call, Claude drafts each pre-call brief and CRM call note, and code checks every talking point against the FDA label, sends off-label questions to Medical and adverse events to safety, and holds spoken briefs with unverified drug-name pronunciations; 30-case gate passed on three live runs with 0 critical errors | [Demo](https://pranavgudise.dev/launch-field-kit/) |
 
 ## Rollout and data-readiness checks
 
